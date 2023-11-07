@@ -1,1 +1,1 @@
-![image](https://github.com/pedrohfz/CashGuardian/assets/123003623/2563dadd-cf0c-4673-9f58-ea1b0f712ca7)
+![image](https://github.com/pedrohfz/CashGuardian/assets/123003623/e9a76fa5-7fc0-4bcd-bb36-ab707301c8c7)
